@@ -1,4 +1,4 @@
 from math import pi
 def areaCirculo(r):
-    return pi * (r ** 2)
+    print( pi * (r ** 2))
 
